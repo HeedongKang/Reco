@@ -1,23 +1,20 @@
 <!doctype html>
 <html lang="ko">
 <head>
-	
 	<meta charset="utf-8">
-	<meta http-equiv="imagetoolbar" content="no">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 
+	<title>레코 RecycleECO</title>
 	<meta name="title" content="레코 RecycleECO">
 	<meta name="keyword" content="레코, 산업폐기물, 폐기물처리, 폐기물수거, 폐기물처리업체, 폐기물">
 	<meta name="description" content="산업폐기물 처리 전문기업 레코. 대한민국 대표산업이 레코와 함께합니다.">
-	<meta property="og:title" content="레코 RecycleECO" /> 
-	<meta property="og:url" content="레코.com" />
-	<meta property="og:type" content="website" />
-	<meta property="og:image" content="./images/og_image.png" /> 
-	<meta property="og:title" content="레코 RecycleECO" /> 
-	<meta property="og:description" content="대한민국 대표산업이 레코와 함께합니다." /> 
+	<meta property="og:title" content="레코 RecycleECO">
+	<meta property="og:url" content="레코.com">
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="./images/og_image.png">
+	<meta property="og:description" content="대한민국 대표산업이 레코와 함께합니다.">
+	<link rel="canonical" href="https://레코.com/">
 
-	<title>레코 RecycleECO</title>
 	<link rel="shortcut icon" href="./images/favicon/favicon.ico" type="image/x-icon">
 	<link rel="icon" href="./images/favicon/favicon.ico" type="image/x-icon">
 	<link rel="apple-touch-icon" sizes="57x57" href="./images/favicon/apple-icon-57x57.png">
@@ -38,399 +35,367 @@
 	<meta name="msapplication-TileImage" content="./images/favicon/ms-icon-144x144.png">
 	<meta name="theme-color" content="#ffffff">
 
-	<link rel="canonical" href="https://레코.com/">
-	<link rel="stylesheet" type="text/css" href="./css/reset.css?220606">
-	<link rel="stylesheet" type="text/css" href="./css/include.css?220606">
-	<link rel="stylesheet" type="text/css" href="./css/mo_include.css?220606">
-	<link rel="stylesheet" type="text/css" href="./css/style.css?220606">
-	<link rel="stylesheet" type="text/css" href="./css/mo_style.css?220606">
-	<link rel="stylesheet" type="text/css" href="./css/fullpage.css?220606">
-	<link rel="stylesheet" type="text/css" href="./css/fullpage.min.css?220606">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap">
+	<!-- 트럭 적재함 글자에만 쓰는 글꼴이라 필요한 글자만 받습니다. -->
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&amp;text=%EC%82%B0%EC%97%85%ED%8F%90%EA%B8%B0%EB%AC%BC%EB%A0%88%EC%BD%94%20&amp;display=swap">
+	<link rel="stylesheet" href="./css/main.css?261215">
+	<script src="./js/main.js?261215b" defer></script>
 
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-    <script src="./js/fullpage.js" type="text/javascript"></script>
-    <script src="./js/fullpage.min.js" type="text/javascript"></script>
-    <script src="./js/fullpage.extensions.min.js" type="text/javascript"></script>
-    <script src="./js/jquery.slimscroll.min.js" type="text/javascript"></script>
-    <script src="./js/common.js?220606_2" type="text/javascript"></script>
-	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<!-- Global site tag (gtag.js) - Google Analytics, Google Ads -->
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-05Q539VQ19"></script>
 	<script>
-	  window.dataLayer = window.dataLayer || [];
-	  function gtag(){dataLayer.push(arguments);}
-	  gtag('js', new Date());
-	
-	  gtag('config', 'G-05Q539VQ19');
-	  
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-05Q539VQ19');
+		gtag('config', 'AW-10898664156');
 	</script>
-	<script async src="https://www.googletagmanager.com/gtag/js?id=AW-10898664156"></script>	
-	<!-- Global site tag (gtag.js) - Google Ads: 10898664156 -->
-	 <script> 
-	 	window.dataLayer = window.dataLayer || []; 
-	 	function gtag(){dataLayer.push(arguments);} 
-	 	gtag('js', new Date()); 
-	 	gtag('config', 'AW-10898664156');
-	 </script>
 </head>
-<body>
- 
-<div id="animation_box" class="animated bounceIn" style="position: relative; width: 100%; height: 100vh; overflow: hidden;">
-	<div class="logo_intro">  
-		<img src="./images/intro_logo.png" width="100%">
+<body id="top">
+
+<header class="header">
+	<div class="wrap">
+		<a class="logo" href="#top" aria-label="레코 홈"><img src="./images/logo.png" alt="RECO Recycle Eco" width="197" height="91"></a>
+		<nav class="nav" aria-label="주 메뉴">
+			<a href="#clients">고객사</a>
+			<a href="#sites">처리 현장</a>
+			<a href="#steps">견적과 수거</a>
+			<a href="https://blog.naver.com/recycleeco" target="_blank" rel="noopener">블로그</a>
+		</nav>
+		<a class="header-tel" href="tel:1544-6835">
+			<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.6 1.8a12 12 0 0 0 5.8 5.8L16 13l5 2v4a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.200A2 2 0 0 1 5 3z"></path></svg>
+			1544-6835
+		</a>
 	</div>
-</div> 
-  <div class="contents"  style="display:none">
-	<header id="header">
-		<div class="logo">
-			<a href="#1"><img id="logo_ani" src="./images/logo.png"></a>
-		</div>
-		
-		<div class="menuArea">
-			<ul class="icoMenu">
-				<li><a href="tel:1544-6835"><img src="./images/topIco02.png"></a></li>
-			</ul>
-			<div class="contact"><a href="tel:1544-6835">1544-6835</a></div>
-		</div>
-	</header> 		
-	<section id="fullpage" class="fullpage-wrapper" >
-		<div class="section fp-auto-height-responsive">
-			<div class="mainVisual">
-				<div class="txCont">
-					<div class="tit">
-						산업폐기물 처리<br/>전문기업 레코
-					</div>
-					
-					<div class="subTit">자연을 재생합니다 RECYCLE ECO</div>
-				</div>
-				
-				<div class="mouseCont">
-					<div class="text">Scroll Down</div>
-					<div class="ico"><img src="./images/mouseIco.png"></div>
-				</div>
-				
-				<div class="bg">
-					<video id="topVideo" poster="./images/waiting_video.png" preload="auto" data-keepplaying data-autoplay muted loop>
-						<source src="./images/mainVisualWeb.mp4" type="video/mp4">
-					</video>
-				</div>
+</header>
+
+<main>
+	<section class="hero">
+		<svg viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true" class="scene">
+		<path d="M0 210C160 120 330 150 470 190S760 110 930 150s330-50 510 20v190H0z" fill="#7fbf30"></path>
+		<path d="M0 300V232h60v-92h22v92h34v-70h18v70h46l44-34v34l44-34v34l44-34v34h70v-44h92v44h120v-26h150v26h120l44-34v34l44-34v34l44-34v34h60v-110h24v110h30v-82h20v82h150v-40h110v40h150v128H0z" fill="#6eac25"></path>
+		</svg>
+		<div class="wrap">
+			<div class="hero-text">
+				<h1>산업폐기물,<br>레코가 실어&nbsp;갑니다</h1>
+				<p>원하는 날짜와 시간에 수거하고, 처리 과정까지 안내해 드립니다. 견적을 위한 방문은 무료입니다.</p>
+				<a class="btn btn-solid" href="#ask">무료 방문 견적 받기</a>
 			</div>
 		</div>
-		
-		<div class="section">
-			<div class="reason">
-				<div class="titleArea">
-					<div id="titleA_ani" class="inner">
-						<div class="titleA">
-							<div class="tit">
-								<div>레코를</div>
-								<span>선택해야하는 이유</span>
-							</div>
-							<div class="subtit">200개 이상의 고객사</div>
-							<div class="subsA">1996년부터 대한민국 대표 산업이 레코와 함께합니다.</div>
-						</div>
-					</div>
-				</div>
-				
-				<div class="partnerArea">
-					<div class="inner">
-						<ul class="partnersList">
-							<li><img src="./images/partners01.png"></li>
-							<li><img src="./images/partners02.png"></li>
-							<li><img src="./images/partners03.png"></li>
-							<li><img src="./images/partners04.png"></li>
-							<li><img src="./images/partners05.png"></li>
-							<li><img src="./images/partners06.png"></li>
-							<li><img src="./images/partners07.png"></li>
-							<li><img src="./images/partners08.png"></li>
-							<li><img src="./images/partners09.png"></li>
-							<li><img src="./images/partners10.png"></li>
-							<li><img src="./images/partners11.png"></li>
-							<li><img src="./images/partners12.png"></li>
-							<li><img src="./images/partners13.png"></li>
-							<li><img src="./images/partners14.png"></li>
-							<li><img src="./images/partners15.png"></li>
-							<li><img src="./images/partners16.png"></li>
-							<li><img src="./images/partners17.png"></li>
-							<li><img src="./images/partners18.png"></li>
-							<li><img src="./images/partners19.png"></li>
-							<li><img src="./images/partners20.png"></li>
-							<li><img src="./images/partners21.png"></li>
-							<li><img src="./images/partners22.png"></li>
-							<li><img src="./images/partners23.png"></li>
-							<li><img src="./images/partners24.png"></li>
-							<li><img src="./images/partners25.png"></li>
-							<li><img src="./images/partners26.png"></li>
-							<li><img src="./images/partners27.png"></li>
-							<li><img src="./images/partners28.png"></li>
-							<li><img src="./images/partners29.png"></li>
-							<li><img src="./images/partners30.png"></li>
-							<li><img src="./images/partners31.png"></li>
-							<li><img src="./images/partners32.png"></li>
-							<li><img src="./images/partners33.png"></li>
-							<li><img src="./images/partners34.png"></li>
-							<li><img src="./images/partners35.png"></li>
-							<li><img src="./images/partners36.png"></li>
-							<li><img data-src="./images/partners37.png"></li>
-							<li><img data-src="./images/partners38.png"></li>
-							<li><img data-src="./images/partners39.png"></li>
-							<li><img data-src="./images/partners40.png"></li>
-							<li><img data-src="./images/partners41.png"></li>
-							<li><img data-src="./images/partners42.png"></li>
-							<li><img data-src="./images/partners43.png"></li>
-							<li><img data-src="./images/partners44.png"></li>
-							<li><img data-src="./images/partners45.png"></li>
-							<li><img data-src="./images/partners46.png"></li>
-							<li><img data-src="./images/partners47.png"></li>
-							<li><img data-src="./images/partners48.png"></li>
-							<li><img data-src="./images/partners49.png"></li>
-							<li><img data-src="./images/partners50.png"></li>
-							<li><img data-src="./images/partners51.png"></li>
-							<li><img data-src="./images/partners52.png"></li>
-							<li><img data-src="./images/partners53.png"></li>
-							<li><img data-src="./images/partners54.png"></li>
-							<li><img data-src="./images/partners55.png"></li>
-							<li><img data-src="./images/partners56.png"></li>
-							<li><img data-src="./images/partners57.png"></li>
-							<li><img data-src="./images/partners58.png"></li>
-							<li><img data-src="./images/partners59.png"></li>
-							<li><img data-src="./images/partners60.png"></li>
-							<li><img data-src="./images/partners61.png"></li>
-							<li><img data-src="./images/partners62.png"></li>
-							<li><img data-src="./images/partners63.png"></li>
-							<li><img data-src="./images/partners64.png"></li>
-							<li><img data-src="./images/partners65.png"></li>
-													
-						</ul>
-					</diV>
-				</div>
-			</div>
-		</div>
-		
-		
-		<div class="section">
-		
-			<div class="portfolio">
-				<div class="txCont">
-					<div id="portfolio_ani" class="inner">
-						<div class="titleA">
-							<div class="tit">
-								따라올 수 없는 <span>
-								<br/>압도적인 처리량</span>
-							</div>
-							<div class="subtit">폐기물 누적처리량 100,000,000+</div>
-							<div class="subs">다양한 노하우와 빠른 배차로 폐기물을 신속하게 처리합니다.</div>
-							
-							<div class="linkBtn">
-								<a href="javascript:ChannelIO('show');">
-									<div class="tx">실시간 상담</div>
-									<div class="arrow"><img src="./images/linkArrow.png"></div>
-								</a>
-							</div>
-						</div>
-					</div>
-				</div>
-				
-				<div id="scrollbar">
-					<div class="wrapper">
-						<div class="item card-1" style="margin-left: 40%;"><img src="./images/sec3_bg1.png"></div>
-						<div class="item card-2"><img src="./images/sec3_bg2.png"></div>
-						<div class="item card-3"><img src="./images/sec3_bg3.png"></div>
-						<div class="item card-4"><img src="./images/sec3_bg4.png"></div>
-						<div class="item card-5"><img src="./images/sec3_bg5.png"></div>
-						<div class="item card-6"><img src="./images/sec3_bg6.png"></div>
-						<div class="item card-7"><img data-src="./images/sec3_bg7.png"></div>
-						<div class="item card-8"><img data-src="./images/sec3_bg8.jpeg"></div>
-						<div class="item card-9"><img data-src="./images/sec3_bg9.jpeg"></div>
-						<div class="item card-10"><img data-src="./images/sec3_bg10.jpeg"></div>
-						<div class="item card-11"><img data-src="./images/sec3_bg11.jpeg"></div>
-						<div class="item card-12"><img data-src="./images/sec3_bg12.jpeg"></div>
-						<div class="item card-13"><img data-src="./images/sec3_bg13.jpeg"></div>
-						<div class="item card-14"><img data-src="./images/sec3_bg14.jpeg"></div>
-						<div class="item card-15"><img data-src="./images/sec3_bg15.jpeg"></div>
-						<div class="item card-16"><img data-src="./images/sec3_bg16.jpeg"></div>
-						<div class="item card-17"><img data-src="./images/sec3_bg17.jpeg"></div>
-						<div class="item card-18"><img data-src="./images/sec3_bg18.jpeg"></div>
-						<div class="item card-19"><img data-src="./images/sec3_bg19.jpeg"></div>
-						<div class="item card-20"><img data-src="./images/sec3_bg20.jpeg"></div>
-						<div class="item card-21"><img data-src="./images/sec3_bg21.jpeg"></div>
-						<div class="item card-22"><img data-src="./images/sec3_bg22.jpg"></div>
-						<div class="item card-23"><img data-src="./images/sec3_bg23.jpg"></div>
-						<div class="item card-24"><img data-src="./images/sec3_bg24.jpg"></div>
-						<div class="item card-25"><img data-src="./images/sec3_bg25.jpg"></div>
-						<div class="item card-26"><img data-src="./images/sec3_bg26.jpg"></div>
-						<div class="item card-27"><img data-src="./images/sec3_bg27.jpg"></div>
-						<div class="item card-28"><img data-src="./images/sec3_bg28.jpg"></div>
-						<div class="item card-29"><img data-src="./images/sec3_bg29.jpg"></div>
-						<div class="item card-30"><img data-src="./images/sec3_bg30.jpg"></div>
-						<div class="item card-31"><img data-src="./images/sec3_bg31.jpg"></div>
-						<div class="item card-32"><img data-src="./images/sec3_bg32.jpg"></div>
-						<div class="item card-33"><a href="https://blog.naver.com/recycleeco" target="_blank">더보기</a></div>
-  					</div>
-  				</div>
-				
-			</div>
-					
-		</div>
-		
-		<div class="section">
-			<div class="quick">
-				<div class="titleA">
-					<div class="tit">
-						<span>빠른</span>견적, <span>빠른</span>수거
-					</div>
-					<div class="subtit">폐기물 전문가 매칭, 상시대기 운송차량</div>
-					<div class="subs">계약부터 수거까지 업계 최고로 빠른 처리가 가능합니다.</div>
-				</div>
-				<div class="inner">
-					<ul id="quick_ani" class ="quickList">
-						<li>
-							<div class="thum"><img src="./images/sec4_3.png"></div>
-							<div class="subj">상시대기 운송차량</div>
-							<div class="subs">
-								원하는 날짜, 시간에 폐기물을 수거하고<br>
-								처리과정을 안내 드립니다.
-							</div>
-						</li>
-						<li>
-							<div class="thum"><img src="./images/sec4_2.png"></div>
-							<div class="subj">폐기물전문가</div>
-							<div class="subs">
-								담당 레코가 배정되어 폐기물을<br>
-								직접 확인하고 무료방문 견적을 드립니다.
-							</div>
-						</li>
-						
-						<li>
-							<div class="thum"><img src="./images/sec4_1.png"></div>
-							<div class="subj">투명한 견적서</div>
-							<div class="subs">
-								폐기물 유형별 단가를 투명하게 공개하여<br>
-								거품없는 가격을 보장합니다.
-							</div>
-						</li>
-					</ul>
-				</div>
-			</div>		
-		</div>
-		
-		
-		<div class="section" id="element1">
-			<div class="counsel">
-				<div class="titleA">
-					<div class="bgText">RECO</div>
-					<div class="tit">산업폐기물처리<br/>지금 바로 <span>레코와 상담하세요</span></div>
-				</div>
-				
-				<ul class="counselList">
-					<li>
-						<div class="ico"><img data-src="./images/counselIco01.png"></div>
-						<div class="num">Step01</div>
-						<div class="subj">상담/접수</div>
-					</li>
-					
-					<li>
-						<div class="ico"><img data-src="./images/counselIco02.png"></div>
-						<div class="num">Step02</div>
-						<div class="subj">현장방문/견적</div>
-					</li>
-					
-					<li>
-						<div class="ico"><img data-src="./images/counselIco03.png"></div>
-						<div class="num">Step03</div>
-						<div class="subj">계약</div>
-					</li>
-					
-					<li>
-						<div class="ico"><img data-src="./images/counselIco04.png"></div>
-						<div class="num">Step04</div>
-						<div class="subj">폐기물 처리</div>
-					</li>
-				</ul>
-				
-				<div id="btn_ani" class="btnList">
-					<div class="borbtn">
-						<a href="javascript:ChannelIO('show');">
-							<div class="ico"><img src="./images/online.png"></div>
-							<div class="tx">실시간 온라인 상담</div>
-						</a>
-					</div>
-					
-					<div class="backbtn">
-						<a href="tel:1544-6835">
-							<div class="ico"><img src="./images/call.png"></div>
-							<div class="tx">전화상담 1544-6835</div>
-						</a>
-					</div>
-				</div>
-			</div>	
-			
-			<footer id="footer">
-				<div class="footerArea">
-					<div class="lfA">
-						<div class="footLogo"><img src="./images/footLogo.png"></div>
-						<div class="copy">
-							주소   : 경상북도 구미시 산호대로32길 5(옥계동) / e-mail : recycleeco@naver.com<br/>
-							Copyright RECO Co., Ltd. All right reserved. 
-						</div>
-					</div>
-					
-					<div class="rtA">
-						<div class="subj">
-							<div class="ico"><img src="./images/rtIco.png"></div>
-							<div class="tx">고객센터</div>
-						</div>
-						<div class="callNum">
-							1544-6835
-						</div>
-					</div>
-				</div>
-			</footer>
+		<svg class="truck" viewBox="0 0 1080 562" role="img" aria-label="초록색 암롤 적재함을 들어 올려 폐기물을 내리는 레코 트럭">
+		<g stroke-linejoin="round">
+		<path d="M690 562c30-34 62-30 84-62 20-30 44-26 64-58 22-30 48-26 72 4 22 26 54 22 72 52 18 28 60 30 98 64z" fill="#57688f"></path>
+		<path d="M838 442c22-30 48-26 72 4 22 26 54 22 72 52 18 28 60 30 98 64H930c-20-50-70-60-92-120z" fill="#45557c"></path>
+		</g>
+		<path d="M470 452L508 258" stroke="#1d2d5a" stroke-width="26" stroke-linecap="round"></path>
+		<path d="M494 330L512 238" stroke="#c9d3df" stroke-width="13" stroke-linecap="round"></path>
+		<path d="M560 452L640 366" stroke="#1d2d5a" stroke-width="16" stroke-linecap="round"></path>
+		<g transform="rotate(38 740 436)">
+		<rect x="240" y="286" width="500" height="150" fill="#1f6f55"></rect>
+		<path d="M240 372h500v64H240z" fill="#195e48"></path>
+		<g fill="#2f8a6b"><rect x="240" y="286" width="14" height="150"></rect><rect x="312" y="286" width="12" height="150"></rect><rect x="384" y="286" width="12" height="150"></rect><rect x="456" y="286" width="12" height="150"></rect><rect x="528" y="286" width="12" height="150"></rect><rect x="600" y="286" width="12" height="150"></rect><rect x="672" y="286" width="12" height="150"></rect><rect x="726" y="286" width="14" height="150"></rect></g>
+		<g fill="#124a38"><rect x="254" y="286" width="5" height="150"></rect><rect x="324" y="286" width="5" height="150"></rect><rect x="396" y="286" width="5" height="150"></rect><rect x="468" y="286" width="5" height="150"></rect><rect x="540" y="286" width="5" height="150"></rect><rect x="612" y="286" width="5" height="150"></rect><rect x="684" y="286" width="5" height="150"></rect></g>
+		<rect x="234" y="278" width="512" height="15" fill="#3f9f7d"></rect>
+		<rect x="234" y="430" width="512" height="18" fill="#0e3b2c"></rect>
+		<path d="M244 330h-26v-30" fill="none" stroke="#0e3b2c" stroke-width="10"></path>
+		<rect x="306" y="324" width="384" height="72" fill="#1f6f55"></rect>
+		<text x="498" y="378" text-anchor="middle" font-family="'Black Han Sans', 'IBM Plex Sans KR', sans-serif" font-size="52" letter-spacing="5" fill="#ffffff">산업폐기물 레코</text>
+		</g>
+		<g transform="rotate(-30 832 318)"><rect x="826" y="314" width="15" height="146" fill="#2f8a6b"></rect><rect x="837" y="314" width="5" height="146" fill="#124a38"></rect></g>
+		<g stroke="none">
+		<g transform="rotate(24 800 412)"><rect x="772" y="388" width="54" height="42" fill="#d9a565"></rect><rect x="772" y="412" width="54" height="18" fill="#b98345"></rect><rect x="794" y="388" width="9" height="42" fill="#f1dcae"></rect></g>
+		<g transform="rotate(-16 762 462)"><rect x="742" y="444" width="44" height="36" fill="#f5f7ef"></rect><rect x="742" y="464" width="44" height="16" fill="#cfd8cf"></rect></g>
+		<g transform="rotate(38 838 470)"><rect x="816" y="450" width="46" height="36" fill="#4d8fd6"></rect><rect x="816" y="470" width="46" height="16" fill="#326fb3"></rect></g>
+		<g transform="rotate(-10 912 452)"><rect x="880" y="428" width="64" height="46" fill="#d9a565"></rect><rect x="880" y="454" width="64" height="20" fill="#b98345"></rect><rect x="906" y="428" width="10" height="46" fill="#f1dcae"></rect></g>
+		<g transform="rotate(16 790 520)"><rect x="760" y="498" width="58" height="42" fill="#d9a565"></rect><rect x="760" y="522" width="58" height="18" fill="#b98345"></rect><rect x="784" y="498" width="9" height="42" fill="#f1dcae"></rect></g>
+		<g transform="rotate(-26 876 520)"><rect x="850" y="500" width="50" height="38" fill="#f5f7ef"></rect><rect x="850" y="522" width="50" height="16" fill="#cfd8cf"></rect></g>
+		<g transform="rotate(22 968 516)"><rect x="940" y="492" width="56" height="44" fill="#4d8fd6"></rect><rect x="940" y="518" width="56" height="18" fill="#326fb3"></rect></g>
+		<g transform="rotate(-8 1030 548)"><rect x="1000" y="526" width="60" height="38" fill="#d9a565"></rect><rect x="1000" y="546" width="60" height="18" fill="#b98345"></rect></g>
+		<circle cx="742" cy="548" r="13" fill="#f5f7ef"></circle><circle cx="924" cy="546" r="15" fill="#f5f7ef"></circle>
+		</g>
+		<rect x="200" y="440" width="552" height="24" fill="#2b3c6b"></rect><rect x="200" y="456" width="552" height="10" fill="#16223f"></rect>
+		<rect x="290" y="466" width="130" height="52" rx="6" fill="#c9d3df"></rect><rect x="290" y="494" width="130" height="24" rx="6" fill="#9fadbf"></rect>
+		<circle cx="742" cy="440" r="13" fill="#c9d3df"></circle>
+		<path d="M62 520l-8-96c-2-20 2-40 8-58l24-82c6-20 18-30 40-30h108c10 0 16 6 16 16v250z" fill="#ffffff"></path>
+		<path d="M54 424h196v96H62z" fill="#dfe6ee"></path>
+		<path d="M112 254c18-24 46-34 82-34h44c8 0 12 4 12 12v22z" fill="#eef2f6"></path>
+		<path d="M96 296c4-12 10-18 22-18h22v86H74z" fill="#223a5e"></path><path d="M96 296c4-12 10-18 22-18h6l-34 86H74z" fill="#5c83ad"></path>
+		<path d="M152 278h66c6 0 10 4 10 10v76h-76z" fill="#223a5e"></path><path d="M152 278h34l-34 60z" fill="#5c83ad"></path>
+		<path d="M146 270v230M234 270v180" stroke="#b7c3d0" stroke-width="3"></path>
+		<path d="M54 424l196-40v20L55 444z" fill="#77bc28"></path>
+		<text x="158" y="446" font-family="'IBM Plex Sans KR', sans-serif" font-size="27" font-weight="700" fill="#1d2d5a">RECO</text>
+		<rect x="206" y="372" width="20" height="6" rx="3" fill="#8b99aa"></rect>
+		<path d="M84 286L58 280M58 278v74" stroke="#16223f" stroke-width="5" fill="none"></path><rect x="42" y="290" width="18" height="60" rx="5" fill="#16223f"></rect>
+		<rect x="44" y="486" width="60" height="38" rx="7" fill="#2b3c6b"></rect><rect x="50" y="456" width="20" height="24" rx="5" fill="#ffe9a3"></rect>
+		<path d="M82 520a60 60 0 0 1 120 0z" fill="#16223f"></path>
+		<path d="M456 486h280" stroke="#16223f" stroke-width="10" stroke-linecap="round"></path>
+		<g fill="#10182c"><circle cx="142" cy="514" r="47"></circle><circle cx="500" cy="514" r="47"></circle><circle cx="598" cy="514" r="47"></circle><circle cx="696" cy="514" r="47"></circle></g>
+		<g fill="#c9d3df"><circle cx="142" cy="514" r="25"></circle><circle cx="500" cy="514" r="25"></circle><circle cx="598" cy="514" r="25"></circle><circle cx="696" cy="514" r="25"></circle></g>
+		<g fill="none" stroke="#7d8ba0" stroke-width="5" stroke-dasharray="5 6.800"><circle cx="142" cy="514" r="15"></circle><circle cx="500" cy="514" r="15"></circle><circle cx="598" cy="514" r="15"></circle><circle cx="696" cy="514" r="15"></circle></g>
+		</svg>
+	</section>
+
+	<section class="figures" aria-label="레코 현황">
+		<div class="wrap">
+			<div><strong>1996년</strong><span>대한민국 대표 산업과 함께하기 시작한 해</span></div>
+			<div><strong>200+</strong><span>함께하는 고객사</span></div>
+			<div><strong class="accent">100,000,000+</strong><span>폐기물 누적 처리량</span></div>
 		</div>
 	</section>
- </div>
-	
-<script>
-  (function() {
-    var w = window;
-    if (w.ChannelIO) {
-      return (window.console.error || window.console.log || function(){})('ChannelIO script included twice.');
-    }
-    var ch = function() {
-      ch.c(arguments);
-    };
-    ch.q = [];
-    ch.c = function(args) {
-      ch.q.push(args);
-    };
-    w.ChannelIO = ch;
-    function l() {
-      if (w.ChannelIOInitialized) {
-        return;
-      }
-      w.ChannelIOInitialized = true;
-      var s = document.createElement('script');
-      s.type = 'text/javascript';
-      s.async = true;
-      s.src = 'https://cdn.channel.io/plugin/ch-plugin-web.js';
-      s.charset = 'UTF-8';
-      var x = document.getElementsByTagName('script')[0];
-      x.parentNode.insertBefore(s, x);
-    }
-    if (document.readyState === 'complete') {
-      l();
-    } else if (window.attachEvent) {
-      window.attachEvent('onload', l);
-    } else {
-      window.addEventListener('DOMContentLoaded', l, false);
-      window.addEventListener('load', l, false);
-    }
-  })();
-  ChannelIO('boot', {
-    "pluginKey": "a5e02ed5-642c-480a-ac2a-f69d22cfee77" //please fill with your plugin key
-  });
 
-</script>		
-	
+	<section id="clients" class="section">
+		<div class="wrap">
+			<h2>전자부터 시멘트, 공공기관까지<br>레코에 맡깁니다</h2>
+			<div class="client-group">
+				<h3>전자·소재</h3>
+				<ul class="logos">
+					<li><img src="./images/partners01.png" alt="LG전자" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners02.png" alt="LG디스플레이" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners03.png" alt="LG이노텍" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners04.png" alt="SK실트론" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners06.png" alt="삼성코닝어드밴스드글라스" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners10.png" alt="AGC" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners20.png" alt="PI첨단소재" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners53.png" alt="TORAY" width="218" height="78" loading="lazy"></li>
+				</ul>
+			</div>
+			<div class="client-group">
+				<h3>중공업·시멘트·엔지니어링</h3>
+				<ul class="logos">
+					<li><img src="./images/partners08.png" alt="현대제철" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners09.png" alt="현대엔지니어링" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners05.png" alt="SK건설" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners07.png" alt="삼성중공업" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners22.png" alt="한일현대시멘트" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners23.png" alt="쌍용양회" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners24.png" alt="고려시멘트" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners25.png" alt="한라시멘트" width="218" height="78" loading="lazy"></li>
+				</ul>
+			</div>
+			<div class="client-group">
+				<h3>공공</h3>
+				<ul class="logos">
+					<li><img src="./images/partners11.png" alt="환경부" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners13.png" alt="코레일" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners14.png" alt="부산교통공사" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners12.png" alt="나라장터" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners15.png" alt="경주시" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners16.png" alt="구미시" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners17.png" alt="구미시설공단" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners18.png" alt="청도군" width="218" height="78" loading="lazy"></li>
+				</ul>
+			</div>
+			<div class="client-group" id="more-clients" hidden>
+				<h3>그 밖의 고객사</h3>
+				<ul class="logos">
+					<li><img src="./images/partners19.png" alt="테크로스 환경서비스" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners21.png" alt="올품" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners26.png" alt="한진케미칼" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners27.png" alt="티케이케미칼" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners28.png" alt="KD Chem" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners29.png" alt="SG케미칼" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners30.png" alt="삼성 니팅니들" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners31.png" alt="광성전자" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners32.png" alt="윤진테크" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners33.png" alt="모빈텍" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners34.png" alt="INT.Tec" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners35.png" alt="AVATEC" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners36.png" alt="고려아연" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners37.png" alt="Eugenetec" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners38.png" alt="에코비트그린" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners39.png" alt="SUNGSHIN" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners40.png" alt="순천향대학교 서울병원" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners41.png" alt="알테크노메탈" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners42.png" alt="CLARIOS" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners43.png" alt="원익QnC" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners44.png" alt="KV MATERIALS" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners45.png" alt="PCT" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners46.png" alt="Energy Networks" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners47.png" alt="KBI국인산업" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners48.png" alt="휘닉스테크" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners49.png" alt="태형기업" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners50.png" alt="제일윈텍" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners51.png" alt="Union materials" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners52.png" alt="NPK" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners54.png" alt="PURITECH" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners55.png" alt="거양금속" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners56.png" alt="정수유통" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners57.png" alt="GLOBAL PMC" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners58.png" alt="SERVEONE" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners59.png" alt="대한바이오팜" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners60.png" alt="INOCHEM" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners61.png" alt="Shinil Tex" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners62.png" alt="JFM" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners63.png" alt="다산정공" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners64.png" alt="nature" width="218" height="78" loading="lazy"></li>
+					<li><img src="./images/partners65.png" alt="NANO" width="218" height="78" loading="lazy"></li>
+				</ul>
+			</div>
+			<div class="clients-more">
+				<button class="btn btn-line" type="button" id="toggle-clients" aria-expanded="false" aria-controls="more-clients">고객사 더 보기</button>
+			</div>
+		</div>
+	</section>
+
+	<section id="sites" class="section sites">
+		<div class="wrap">
+			<div class="sites-head">
+				<h2>따라올 수 없는<br>압도적인 처리량</h2>
+				<p>다양한 노하우와 빠른 배차로 폐기물을 신속하게 처리합니다.</p>
+			</div>
+			<div class="mosaic">
+				<img class="b2" src="./images/sec3_bg10.jpeg" alt="처리장에서 적재함을 기울여 폐기물을 내리는 트럭" width="640" height="480" loading="lazy">
+				<img class="h2" src="./images/sec3_bg11.jpeg" alt="굴착기로 폐기물을 적재함에 싣는 현장" width="480" height="640" loading="lazy">
+				<img src="./images/sec3_bg14.jpeg" alt="집게차로 종이 상자를 싣는 현장" width="480" height="360" loading="lazy">
+				<img src="./images/sec3_bg12.jpeg" alt="창고 앞에 놓인 초록색 암롤 적재함과 집게차" width="640" height="480" loading="lazy">
+				<img src="./images/sec3_bg28.jpg" alt="공장 설비 아래에서 적재함을 채우는 모습" width="350" height="467" loading="lazy">
+				<img src="./images/sec3_bg15.jpeg" alt="야외 처리장에서 적재함을 세운 트럭" width="640" height="480" loading="lazy">
+				<img class="w2" src="./images/sec3_bg31.jpg" alt="실내 야적장에 폐기물을 내리는 트럭" width="500" height="237" loading="lazy">
+			</div>
+			<a class="btn btn-line btn-light" href="https://blog.naver.com/recycleeco" target="_blank" rel="noopener">블로그에서 현장 더 보기</a>
+		</div>
+	</section>
+
+	<section id="steps" class="section">
+		<div class="wrap steps">
+			<div class="steps-intro">
+				<h2>빠른 견적, 빠른 수거</h2>
+				<p>폐기물 전문가를 연결하고 운송 차량을 상시 대기시킵니다. 그래서 계약부터 수거까지 빠르게 끝납니다.</p>
+				<img src="./images/fleet.jpg" alt="나란히 대기 중인 운송 트럭들" width="1120" height="840" loading="lazy">
+			</div>
+			<ol>
+				<li>
+					<svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1d2d5a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 8h36v25H22l-9 8v-8H6z" fill="#8ccb3c"></path><path d="M15 17h18M15 24h11"></path></svg>
+					<div>
+						<h3>상담과 접수</h3>
+						<p>전화나 견적 요청서로 접수합니다.</p>
+					</div>
+				</li>
+				<li>
+					<svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1d2d5a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 44S9 30 9 19a15 15 0 0 1 30 0c0 11-15 25-15 25z" fill="#8ccb3c"></path><circle cx="24" cy="19" r="5" fill="#ffffff"></circle></svg>
+					<div>
+						<h3>현장 방문과 견적</h3>
+						<p>담당 레코가 배정되어 폐기물을 직접 확인하고 무료로 견적을 드립니다.</p>
+					</div>
+				</li>
+				<li>
+					<svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1d2d5a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 5h21l9 9v29H9z" fill="#8ccb3c"></path><path d="M30 5v9h9M16 22h16M16 29h16M16 36h9"></path></svg>
+					<div>
+						<h3>계약</h3>
+						<p>폐기물 유형별 단가를 투명하게 공개한 견적서로, 거품 없는 가격에 계약합니다.</p>
+					</div>
+				</li>
+				<li>
+					<svg width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#1d2d5a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 11h27v24H3z" fill="#8ccb3c"></path><path d="M30 19h8l7 8v8H30z"></path><circle cx="12" cy="37" r="5" fill="#ffffff"></circle><circle cx="36" cy="37" r="5" fill="#ffffff"></circle></svg>
+					<div>
+						<h3>수거와 처리</h3>
+						<p>원하는 날짜와 시간에 수거하고 처리 과정을 안내해 드립니다.</p>
+					</div>
+				</li>
+			</ol>
+		</div>
+	</section>
+
+	<section id="ask" class="section ask">
+		<div class="wrap">
+			<div class="ask-intro">
+				<h2>어떤 폐기물이<br>얼마나 나오나요?</h2>
+				<p>종류와 양을 적어 보내 주세요. 담당 레코가 내용을 확인하고 연락드립니다.</p>
+				<div class="ask-note">
+					<strong>건설폐기물은 취급하지 않습니다</strong>
+					<p>공장과 사업장에서 나오는 산업폐기물을 처리합니다.</p>
+				</div>
+				<div class="ask-note">
+					<strong>전화가 편하시면</strong>
+					<a class="ask-tel" href="tel:1544-6835">1544-6835</a>
+				</div>
+			</div>
+
+			<div class="card">
+				<!-- action에 Google Apps Script 웹 앱 주소를 넣습니다. 접수 코드와 배포 방법은 apps-script/Code.gs에 있습니다. -->
+				<form id="ask-form" action="https://script.google.com/macros/s/AKfycbwBTFKikHSw22j9hqE-itVA_rbx35QmBlDK6mhnSKGFDVT5p2Ft4iWCxLTAfM4HMdI/exec" data-mail="recycleeco@naver.com" method="post">
+					<input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+					<div class="field full">
+						<label for="f-kind">폐기물 종류</label>
+						<input id="f-kind" name="폐기물 종류" data-key="kind" type="text" autocomplete="off" maxlength="100" placeholder="예: 폐합성수지, 폐목재, 오니" aria-describedby="e-kind" required>
+						<p class="error" id="e-kind" hidden></p>
+					</div>
+					<fieldset class="field full" aria-describedby="e-amount">
+						<legend>한 번에 나오는 양</legend>
+						<div class="chips">
+							<label><input type="radio" name="한 번에 나오는 양" data-key="amount" value="1톤 미만" required><span>1톤 미만</span></label>
+							<label><input type="radio" name="한 번에 나오는 양" data-key="amount" value="1~5톤" required><span>1~5톤</span></label>
+							<label><input type="radio" name="한 번에 나오는 양" data-key="amount" value="5~10톤" required><span>5~10톤</span></label>
+							<label><input type="radio" name="한 번에 나오는 양" data-key="amount" value="10톤 이상" required><span>10톤 이상</span></label>
+							<label><input type="radio" name="한 번에 나오는 양" data-key="amount" value="잘 모르겠음" required><span>잘 모르겠음</span></label>
+						</div>
+						<p class="error" id="e-amount" hidden></p>
+					</fieldset>
+					<fieldset class="field full" aria-describedby="e-cycle">
+						<legend>배출 주기</legend>
+						<div class="chips">
+							<label><input type="radio" name="배출 주기" data-key="cycle" value="한 번만" required><span>한 번만</span></label>
+							<label><input type="radio" name="배출 주기" data-key="cycle" value="정기적으로" required><span>정기적으로</span></label>
+						</div>
+						<p class="error" id="e-cycle" hidden></p>
+					</fieldset>
+					<div class="field full">
+						<label for="f-place">사업장 위치</label>
+						<input id="f-place" name="사업장 위치" data-key="place" type="text" autocomplete="off" maxlength="100" placeholder="예: 구미시 옥계동" aria-describedby="e-place" required>
+						<p class="error" id="e-place" hidden></p>
+					</div>
+					<div class="field">
+						<label for="f-company">회사명과 담당자</label>
+						<input id="f-company" name="회사명과 담당자" data-key="company" type="text" autocomplete="off" maxlength="100" placeholder="예: ○○산업 김담당" aria-describedby="e-company" required>
+						<p class="error" id="e-company" hidden></p>
+					</div>
+					<div class="field">
+						<label for="f-phone">연락처</label>
+						<input id="f-phone" name="연락처" data-key="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="예: 010-0000-0000" aria-describedby="e-phone" required>
+						<p class="error" id="e-phone" hidden></p>
+					</div>
+					<div class="field full">
+						<label for="f-memo">더 알려 주실 내용 <span>(선택)</span></label>
+						<textarea id="f-memo" name="더 알려 주실 내용" rows="3" maxlength="2000" placeholder="희망 수거일, 보관 상태 등"></textarea>
+					</div>
+					<div class="full agree">
+						<label><input type="checkbox" id="f-agree" required aria-describedby="agree-note">개인정보 수집과 이용에 동의합니다</label>
+						<p id="agree-note">회사명, 담당자, 연락처, 사업장 위치를 견적 상담에만 쓰고, 요청일부터 1년 뒤 파기합니다.</p>
+					</div>
+					<button class="btn btn-solid full" type="submit" id="send">견적 요청 보내기</button>
+					<p class="full fail" id="fail" role="alert" hidden>요청을 보내지 못했습니다. 잠시 뒤 다시 누르시거나 <a href="tel:1544-6835">1544-6835</a>로 전화 주세요. <a id="fail-mail" href="mailto:recycleeco@naver.com">메일로 직접 보내기</a></p>
+				</form>
+
+				<div id="done" class="done" hidden>
+					<h3 tabindex="-1">견적 요청을 보냈습니다</h3>
+					<p>담당 레코가 내용을 확인하고 <span id="done-phone"></span>로 연락드립니다.</p>
+					<p class="done-summary" id="done-summary"></p>
+					<button class="btn btn-line" type="button" id="again">다른 폐기물도 요청하기</button>
+				</div>
+			</div>
+		</div>
+	</section>
+</main>
+
+<footer class="footer">
+	<div class="wrap">
+		<img src="./images/logo-white.png" alt="RECO Recycle Eco" width="197" height="91" loading="lazy">
+		<!-- 사업자등록번호와 폐기물처리업 허가번호가 정해지면 주소 아래에 한 줄씩 추가합니다. -->
+		<address>
+			경상북도 구미시 산호대로32길 5(옥계동)<br>
+			<a href="mailto:recycleeco@naver.com">recycleeco@naver.com</a>
+			<small>Copyright RECO Co., Ltd. All rights reserved.</small>
+		</address>
+		<div>고객센터<a class="footer-tel" href="tel:1544-6835">1544-6835</a></div>
+	</div>
+</footer>
+
+<div class="bottom-bar" id="bottom-bar">
+	<a class="btn btn-line" href="tel:1544-6835">전화 상담</a>
+	<a class="btn btn-solid" href="#ask">견적 요청</a>
+</div>
 
 </body>
 </html>
