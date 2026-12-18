@@ -45,12 +45,27 @@ h2 { font-size: clamp(32px, 3.6vw, 50px); line-height: 1.22; letter-spacing: -.0
 .header-tel { display: flex; align-items: center; gap: 10px; min-height: 48px; font-size: 22px; font-weight: 700; text-decoration: none; }
 
 /* 첫 화면 */
-.hero { position: relative; overflow: hidden; min-height: 700px; background: var(--lime); }
-.hero .wrap { position: relative; z-index: 2; }
-.hero-text { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; max-width: 560px; padding: 84px 0; }
-.hero-text p { max-width: 430px; font-size: 19px; font-weight: 500; }
-.scene { position: absolute; left: 0; bottom: 0; width: 100%; height: 360px; }
-.truck { position: absolute; right: -28px; bottom: 0; z-index: 1; width: min(64vw, 1040px); height: auto; }
+.hero { position: relative; display: flex; align-items: center; justify-content: center; min-height: 640px; height: calc(100vh - 84px); height: calc(100svh - 84px); overflow: hidden; background: #2f6f86; color: #fff; text-align: center; }
+.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(8, 30, 45, .38), rgba(8, 30, 45, .12) 70%); }
+.hero-text { position: relative; z-index: 1; padding: 0 20px; text-shadow: 0 2px 18px rgba(0, 0, 0, .35); }
+.hero h1 { font-size: clamp(36px, 5vw, 72px); line-height: 1.15; }
+.hero-text p { margin-top: 20px; font-size: clamp(17px, 2.4vw, 34px); font-weight: 400; letter-spacing: -.01em; }
+.hero-by { margin-bottom: 14px; font-size: clamp(17px, 1.8vw, 24px); font-weight: 600; }
+.hero-scroll { position: absolute; left: 50%; bottom: 20px; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 10px; transform: translateX(-50%); color: #fff; font-size: 16px; text-decoration: none; }
+.hero-scroll img { width: 30px; }
+
+/* 처음 들어올 때: 로고가 튀어나왔다 사라지고, 첫 화면이 가운데서 둥글게 열린다 (예전 화면과 같은 순서) */
+.intro { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+	.intro { position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; background: #fff; pointer-events: none; animation: intro-hide 0s linear 2.6s forwards; }
+	.intro img { width: min(261px, 60vw); animation: bounce-in 1s both, bounce-out .8s 1.8s both; }
+	.hero { animation: open-up 2s ease-in-out 2.6s both; }
+}
+@keyframes intro-hide { to { visibility: hidden; } }
+@keyframes bounce-in { 0% { opacity: 0; transform: scale(.3); } 50% { opacity: 1; transform: scale(1.05); } 70% { transform: scale(.9); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes bounce-out { 25% { transform: scale(.95); } 50% { opacity: 1; transform: scale(1.1); } 100% { opacity: 0; transform: scale(.3); } }
+@keyframes open-up { 0% { clip-path: inset(50% round 50%); } 60% { clip-path: inset(12% 8% round 50%); } 100% { clip-path: inset(0 round 0); } }
 
 /* 현황 */
 .figures { background: var(--navy); color: #cdd6ea; }
@@ -135,9 +150,6 @@ h2 { font-size: clamp(32px, 3.6vw, 50px); line-height: 1.22; letter-spacing: -.0
 
 @media (max-width: 980px) {
 	.nav { display: none; }
-	.hero { min-height: 0; }
-	.hero-text { max-width: none; padding: 56px 0 0; }
-	.truck { position: relative; right: auto; width: 112%; margin: 8px -6% 0 -2%; }
 	.client-group { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 	.steps, .ask > .wrap { grid-template-columns: minmax(0, 1fr); gap: 40px; }
 }
@@ -145,11 +157,12 @@ h2 { font-size: clamp(32px, 3.6vw, 50px); line-height: 1.22; letter-spacing: -.0
 @media (max-width: 640px) {
 	.wrap { padding-left: 20px; padding-right: 20px; }
 	.section { padding: 64px 0; }
-	.truck { width: 132%; margin-left: -4%; }
 	.logos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 12px; }
 	.mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 150px; gap: 8px; }
 	.card form { grid-template-columns: minmax(0, 1fr); }
 	.footer { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+	.hero { min-height: 500px; }
+	.hero-scroll { bottom: calc(96px + env(safe-area-inset-bottom)); }
 	.bottom-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; display: flex; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: #fff; }
 	.bottom-bar.is-away { visibility: hidden; }
 	.bottom-bar .btn { flex: 1; min-height: 54px; padding: 0 12px; font-size: 17px; font-weight: 700; }
